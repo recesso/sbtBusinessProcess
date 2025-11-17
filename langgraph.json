@@ -1,0 +1,11 @@
+{
+  "name": "sbtbusinessprocess",
+  "lc_hosted": true,
+  "repo_url": "https://github.com/recesso/businessprocess",  // ← ADD THIS
+  "repo_path": "langgraph.json",
+  "repo_commit": "main",
+  "env_vars": [],
+  "deployment_type": "dev",
+  "shareable": true,
+  "build_on_push": true
+}
